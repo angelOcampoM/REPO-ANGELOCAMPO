@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Linea de tiempo del proyecto
+=======
+Cambio exclusivo rama 001
+>>>>>>> fac/i20233tn058-001
